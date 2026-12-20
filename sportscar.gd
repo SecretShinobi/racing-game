@@ -15,3 +15,4 @@ func _process(delta: float) -> void:
 	
 	steering = move_toward(steering, Input.get_axis("turn_right", "turn_left") * MAX_STEER, delta * 2.5)
 	engine_force = Input.get_axis("brake", "accel") * HORSEPOWER
+	print(str(linear_velocity))

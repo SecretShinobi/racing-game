@@ -478,6 +478,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ucpxg")
 
 [node name="NissanGTR" type="VehicleBody3D" unique_id=668205608]
+gravity_scale = 1.5
 center_of_mass_mode = 1
 script = ExtResource("1_vv6w6")
 
@@ -488,12 +489,11 @@ mesh = SubResource("ArrayMesh_fv2kx")
 shape = SubResource("ConvexPolygonShape3D_xsohk")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1019515088]
-transform = Transform3D(-0.93434405, 0.14668211, -0.32478538, -1.00331645e-08, 0.9113655, 0.4115981, 0.35637224, 0.38457423, -0.85152894, -2.6955595, 1.8926693, -3.894196)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.07011497, 1.8926693, -6.2856455)
 
 [node name="FrontLeft" type="VehicleWheel3D" parent="." unique_id=1642047771]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, 1.9)
 use_as_steering = true
-wheel_friction_slip = 7.0
 
 [node name="Circle" type="MeshInstance3D" parent="FrontLeft" unique_id=966032135]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.98569024, 0.37825716, -1.9488139)
@@ -502,7 +502,6 @@ mesh = SubResource("ArrayMesh_hq6xa")
 [node name="FrontRight" type="VehicleWheel3D" parent="." unique_id=1314587861]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, 1.9)
 use_as_steering = true
-wheel_friction_slip = 7.0
 
 [node name="Circle_001" type="MeshInstance3D" parent="FrontRight" unique_id=392320152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0208777, 0.37825716, -1.9488139)
@@ -511,7 +510,6 @@ mesh = SubResource("ArrayMesh_ytpdk")
 [node name="RearLeft" type="VehicleWheel3D" parent="." unique_id=1773603191]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, -1.65)
 use_as_traction = true
-wheel_friction_slip = 5.0
 
 [node name="Circle_003" type="MeshInstance3D" parent="RearLeft" unique_id=3199463]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0224658, 0.37001133, 1.645543)
@@ -520,7 +518,6 @@ mesh = SubResource("ArrayMesh_se8st")
 [node name="RearRight" type="VehicleWheel3D" parent="." unique_id=1998930873]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, -1.65)
 use_as_traction = true
-wheel_friction_slip = 5.0
 
 [node name="Circle_002" type="MeshInstance3D" parent="RearRight" unique_id=189249807]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0745139, 0.36142945, 1.6434623)

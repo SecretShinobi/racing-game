@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bp1jmd2bpreae"]
 
 [ext_resource type="PackedScene" uid="uid://c7x623ry6xco6" path="res://sportscar.tscn" id="1_a202f"]
-[ext_resource type="PackedScene" uid="uid://ey1bhjs7q3ac" path="res://road.tscn" id="2_noarx"]
+[ext_resource type="PackedScene" uid="uid://dppaxwb6c7578" path="res://my_track.glb" id="1_noarx"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_r4oxc"]
 
@@ -22,26 +22,15 @@ ambient_light_color = Color(1, 1, 1, 1)
 [node name="Boundary" type="CollisionShape3D" parent="World" unique_id=2129402276]
 shape = SubResource("WorldBoundaryShape3D_r4oxc")
 
+[node name="AuxScene" parent="World" unique_id=1564841888 instance=ExtResource("1_noarx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -161.42291, 0.06, -25.0848)
+
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=417135907]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08341026, 8.6973505, 0)
 omni_range = 15.856
 
 [node name="NissanGTR" parent="." unique_id=668205608 instance=ExtResource("1_a202f")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.566512, -25.024115)
+transform = Transform3D(0.03164164, 0, 0.99949926, 0, 1, 0, -0.99949926, 0, 0.03164164, -172.21515, 4.566512, -25.024115)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1714642553]
 environment = SubResource("Environment_r4oxc")
-
-[node name="Road" parent="." unique_id=2012918620 instance=ExtResource("2_noarx")]
-
-[node name="Road2" parent="." unique_id=1625987172 instance=ExtResource("2_noarx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14.91364)
-
-[node name="Road3" parent="." unique_id=927919303 instance=ExtResource("2_noarx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -29.891937)
-
-[node name="Road4" parent="." unique_id=2022909438 instance=ExtResource("2_noarx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 14.841573)
-
-[node name="Road5" parent="." unique_id=611485147 instance=ExtResource("2_noarx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 29.79835)
